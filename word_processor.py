@@ -12,7 +12,7 @@ from utils import resource_path
 class Word文档处理器:
     def __init__(self):
         """初始化Word文档处理器"""
-        # 定义三种合同模板的路径
+        # 定义三种合同模板的路径,根据实际情况修改
         self.模板路径 = {
             "耕地机": resource_path("word/耕地机合同.docx"),
             "碾米机": resource_path("word/碾米机合同.docx"),
